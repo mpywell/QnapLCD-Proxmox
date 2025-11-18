@@ -1,7 +1,7 @@
 # QnapLCD-Proxmox
 
 A simplistic package and examples using the front panel display and buttons
-on QNAP NAS devices under other operating systems. Tested with TVS-671,
+on QNAP NAS devices under other operating systems. Tested with TS-877,
 but should work on other models that use the "A125" display with two buttons.
 
 # What's Included
@@ -23,5 +23,5 @@ In most cases you would setup *preinit.py*, *lcd-menu.py*, and *shutdown.py* to 
 To install, run the setup script as the root user. It needs to be run *as root* to communicate with the display and the Proxmox CLI.
 
 ```
-curl -sSL https://raw.githubusercontent.com/DigitalFunk/QnapLCD-Proxmox/master/setup.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/mpywell/QnapLCD-Proxmox/master/setup.sh | sudo bash
 ```
